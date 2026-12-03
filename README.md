@@ -59,7 +59,7 @@ Images are external Unsplash URLs. Replace those URLs with your own hosted asset
 - Search matches product names, categories, and descriptions as the user types.
 - Category chips filter the catalog, and the sort menu orders products by price.
 - Favorites are temporary visual state and are not persisted.
-- Contact validation checks required name, email, topic, and message fields; name and message also have minimum lengths. Newsletter validation checks for a valid email addresss.
+- Contact validation checks required name, email, topic, and message fields; name and message also have minimum lengths. Newsletter validation checks for a valid email address.
 - Form submissions only display local confirmation messages. They are not sent to a server and do not save customer information.
 - Checkout is a placeholder interaction. No payment, tax, shipping calculation, user account, or order processing is connected.
 
